@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pedra Papel Tesoura - Evolução</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+
+    <h1>⚔ Pedra Papel Tesoura — Evolução ⚔</h1>
+
+    <div class="status-area">
+
+      <div class="status-box">
+        <h2>🔥 Sequência</h2>
+        <span id="streak">0</span>
+      </div>
+
+      <div class="status-box">
+        <h2>⚡ Energia</h2>
+        <span id="energy">0</span>
+      </div>
+
+    </div>
+
+    <div class="arena">
+
+      <img class="hexagono" src="hexagono.png" alt="">
+
+      <!-- NORMAIS -->
+      <button class="choice pedra" data-choice="pedra">
+        ✊
+      </button>
+
+      <button class="choice papel" data-choice="papel">
+        🖐
+      </button>
+
+      <button class="choice tesoura" data-choice="tesoura">
+        ✌
+      </button>
+
+      <!-- EVOLUÇÕES -->
+      <button class="choice meteoro hidden" data-choice="meteoro">
+        ☄️
+      </button>
+
+      <button class="choice contrato hidden" data-choice="contrato">
+        📜
+      </button>
+
+      <button class="choice katana hidden" data-choice="katana">
+        🗡
+      </button>
+
+      <!-- ESPECIAL -->
+      <button class="choice cascavel hidden" data-choice="cascavel">
+        🐍
+      </button>
+
+    </div>
+
+    <div class="battle-area">
+
+      <h2 id="result">Escolha sua jogada</h2>
+
+      <div class="battle-log">
+        <p id="playerMove">Você: -</p>
+        <p id="enemyMove">Inimigo: -</p>
+      </div>
+
+    </div>
+
+    <div class="rules-box">
+
+      <h2>📜 Regras</h2>
+
+      <h3>Normais</h3>
+      <ul>
+        <li>Pedra ganha da Tesoura</li>
+        <li>Tesoura ganha do Papel</li>
+        <li>Papel ganha da Pedra</li>
+      </ul>
+
+      <h3>Evoluções</h3>
+      <ul>
+        <li>☄️ Meteoro → ganha de Pedra, Papel, Tesoura e Katana</li>
+        <li>📜 Contrato → ganha de Meteoro e Pedra</li>
+        <li>🗡 Katana → ganha de Papel e Contrato</li>
+      </ul>
+
+      <h3>🐍 Cascavel</h3>
+      <ul>
+        <li>Ganha de Pedra, Papel, Meteoro e Contrato</li>
+        <li>Perde para Tesoura e Katana</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
